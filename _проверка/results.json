@@ -1,0 +1,4684 @@
+[
+ {
+  "class": "10М",
+  "name": "Койлубаев Малик",
+  "set": "9-11",
+  "tasks": {
+   "A": {
+    "task": "Сдача сомами",
+    "score": 100,
+    "loose": 100,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "2": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Потепление",
+    "score": 100,
+    "loose": 100,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "2": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Анаграммы",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "WA",
+      "OK",
+      "WA",
+      "OK",
+      "OK"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "3": [
+      "WA",
+      "OK",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Простые числа",
+    "score": 30,
+    "loose": 30,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "2": [
+      "TL",
+      "TL~",
+      "OK",
+      "TL",
+      "TL"
+     ],
+     "3": [
+      "TL",
+      "TL",
+      "TL",
+      "TL"
+     ]
+    },
+    "errors": []
+   },
+   "E": {
+    "task": "Скобки",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "OK",
+      "WA",
+      "OK"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "OK",
+      "RE",
+      "WA",
+      "WA",
+      "WA",
+      "RE",
+      "WA"
+     ],
+     "2": [
+      "OK",
+      "WA",
+      "RE",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "OK",
+      "RE",
+      "RE",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "RE"
+     ]
+    },
+    "errors": [
+     "IndexError: list index out of range"
+    ]
+   }
+  },
+  "total": 230,
+  "total_loose": 230
+ },
+ {
+  "class": "10М",
+  "name": "Рахматова Бермет",
+  "set": "9-11",
+  "tasks": {
+   "A": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "OK",
+      "WA",
+      "WA",
+      "OK",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "OK",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "TL",
+      "TL",
+      "TL",
+      "TL"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Анаграммы",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Простые числа",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "OK",
+      "WA",
+      "WA",
+      "WA",
+      "OK",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "E": {
+    "task": "Скобки",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "11М",
+  "name": "Маматысаков Тимур",
+  "set": "9-11",
+  "tasks": {
+   "A": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Анаграммы",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Простые числа",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "E": {
+    "task": "Скобки",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "7М-1",
+  "name": "Айтмаматова Адина",
+  "set": "7",
+  "tasks": {
+   "A": {
+    "task": "Треугольник",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Самса",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "7М-1",
+  "name": "Акматов Нурбек",
+  "set": "7",
+  "tasks": {
+   "A": {
+    "task": "Треугольник",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 1 1'",
+     "ValueError: invalid literal for int() with base 10: '1 1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 2 3'",
+     "ValueError: invalid literal for int() with base 10: '10 1 1'",
+     "ValueError: invalid literal for int() with base 10: '10 6 7'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '2 2 4'",
+     "ValueError: invalid literal for int() with base 10: '3 2 1'",
+     "ValueError: invalid literal for int() with base 10: '3 4 5'",
+     "ValueError: invalid literal for int() with base 10: '4 9 4'",
+     "ValueError: invalid literal for int() with base 10: '5 5 5'",
+     "ValueError: invalid literal for int() with base 10: '5 5 8'",
+     "ValueError: invalid literal for int() with base 10: '5 8 5'",
+     "ValueError: invalid literal for int() with base 10: '7 10 5'",
+     "ValueError: invalid literal for int() with base 10: '8 5 5'"
+    ]
+   },
+   "B": {
+    "task": "Самса",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 0'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '100 250'",
+     "ValueError: invalid literal for int() with base 10: '1000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1000 999'",
+     "ValueError: invalid literal for int() with base 10: '13 38'",
+     "ValueError: invalid literal for int() with base 10: '17 0'",
+     "ValueError: invalid literal for int() with base 10: '2 7'",
+     "ValueError: invalid literal for int() with base 10: '3 999999999'",
+     "ValueError: invalid literal for int() with base 10: '30 90'",
+     "ValueError: invalid literal for int() with base 10: '365 129135379'",
+     "ValueError: invalid literal for int() with base 10: '40 80'",
+     "ValueError: invalid literal for int() with base 10: '45 135'",
+     "ValueError: invalid literal for int() with base 10: '45 179'",
+     "ValueError: invalid literal for int() with base 10: '45 200'",
+     "ValueError: invalid literal for int() with base 10: '497 287498806'",
+     "ValueError: invalid literal for int() with base 10: '50 20'",
+     "ValueError: invalid literal for int() with base 10: '526 563255553'",
+     "ValueError: invalid literal for int() with base 10: '652 353820061'",
+     "ValueError: invalid literal for int() with base 10: '7 20'",
+     "ValueError: invalid literal for int() with base 10: '999 123456789'"
+    ]
+   },
+   "C": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "IndentationError: unindent does not match any outer indentation level"
+    ]
+   },
+   "D": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "7М-1",
+  "name": "Балабаев Андрей",
+  "set": "7",
+  "tasks": {
+   "A": {
+    "task": "Треугольник",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 1 1'",
+     "ValueError: invalid literal for int() with base 10: '1 1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 2 3'",
+     "ValueError: invalid literal for int() with base 10: '10 1 1'",
+     "ValueError: invalid literal for int() with base 10: '10 6 7'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '2 2 4'",
+     "ValueError: invalid literal for int() with base 10: '3 2 1'",
+     "ValueError: invalid literal for int() with base 10: '3 4 5'",
+     "ValueError: invalid literal for int() with base 10: '4 9 4'",
+     "ValueError: invalid literal for int() with base 10: '5 5 5'",
+     "ValueError: invalid literal for int() with base 10: '5 5 8'",
+     "ValueError: invalid literal for int() with base 10: '5 8 5'",
+     "ValueError: invalid literal for int() with base 10: '7 10 5'",
+     "ValueError: invalid literal for int() with base 10: '8 5 5'"
+    ]
+   },
+   "B": {
+    "task": "Самса",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "SyntaxError: expected ':'"
+    ]
+   },
+   "C": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "7М-1",
+  "name": "Карачалов Даян",
+  "set": "7",
+  "tasks": {
+   "A": {
+    "task": "Треугольник",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 1 1'",
+     "ValueError: invalid literal for int() with base 10: '1 1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 2 3'",
+     "ValueError: invalid literal for int() with base 10: '10 1 1'",
+     "ValueError: invalid literal for int() with base 10: '10 6 7'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '2 2 4'",
+     "ValueError: invalid literal for int() with base 10: '3 2 1'",
+     "ValueError: invalid literal for int() with base 10: '3 4 5'",
+     "ValueError: invalid literal for int() with base 10: '4 9 4'",
+     "ValueError: invalid literal for int() with base 10: '5 5 5'",
+     "ValueError: invalid literal for int() with base 10: '5 5 8'",
+     "ValueError: invalid literal for int() with base 10: '5 8 5'",
+     "ValueError: invalid literal for int() with base 10: '7 10 5'",
+     "ValueError: invalid literal for int() with base 10: '8 5 5'"
+    ]
+   },
+   "B": {
+    "task": "Самса",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "7М-1",
+  "name": "Таиров Марик",
+  "set": "7",
+  "tasks": {
+   "A": {
+    "task": "Треугольник",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 1 1'",
+     "ValueError: invalid literal for int() with base 10: '1 1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 2 3'",
+     "ValueError: invalid literal for int() with base 10: '10 1 1'",
+     "ValueError: invalid literal for int() with base 10: '10 6 7'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '2 2 4'",
+     "ValueError: invalid literal for int() with base 10: '3 2 1'",
+     "ValueError: invalid literal for int() with base 10: '3 4 5'",
+     "ValueError: invalid literal for int() with base 10: '4 9 4'",
+     "ValueError: invalid literal for int() with base 10: '5 5 5'",
+     "ValueError: invalid literal for int() with base 10: '5 5 8'",
+     "ValueError: invalid literal for int() with base 10: '5 8 5'",
+     "ValueError: invalid literal for int() with base 10: '7 10 5'",
+     "ValueError: invalid literal for int() with base 10: '8 5 5'"
+    ]
+   },
+   "B": {
+    "task": "Самса",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "7М-1",
+  "name": "Туратбеков Чингиз",
+  "set": "7",
+  "tasks": {
+   "A": {
+    "task": "Треугольник",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "NameError: name 'a' is not defined"
+    ]
+   },
+   "B": {
+    "task": "Самса",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "IndentationError: expected an indented block after 'if' statement on line 3"
+    ]
+   },
+   "C": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "7М-1",
+  "name": "Шагинян Эдгар",
+  "set": "7",
+  "tasks": {
+   "A": {
+    "task": "Треугольник",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 1 1'",
+     "ValueError: invalid literal for int() with base 10: '1 1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 2 3'",
+     "ValueError: invalid literal for int() with base 10: '10 1 1'",
+     "ValueError: invalid literal for int() with base 10: '10 6 7'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '2 2 4'",
+     "ValueError: invalid literal for int() with base 10: '3 2 1'",
+     "ValueError: invalid literal for int() with base 10: '3 4 5'",
+     "ValueError: invalid literal for int() with base 10: '4 9 4'",
+     "ValueError: invalid literal for int() with base 10: '5 5 5'",
+     "ValueError: invalid literal for int() with base 10: '5 5 8'",
+     "ValueError: invalid literal for int() with base 10: '5 8 5'",
+     "ValueError: invalid literal for int() with base 10: '7 10 5'",
+     "ValueError: invalid literal for int() with base 10: '8 5 5'"
+    ]
+   },
+   "B": {
+    "task": "Самса",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 0'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '100 250'",
+     "ValueError: invalid literal for int() with base 10: '1000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1000 999'",
+     "ValueError: invalid literal for int() with base 10: '13 38'",
+     "ValueError: invalid literal for int() with base 10: '17 0'",
+     "ValueError: invalid literal for int() with base 10: '2 7'",
+     "ValueError: invalid literal for int() with base 10: '3 999999999'",
+     "ValueError: invalid literal for int() with base 10: '30 90'",
+     "ValueError: invalid literal for int() with base 10: '365 129135379'",
+     "ValueError: invalid literal for int() with base 10: '40 80'",
+     "ValueError: invalid literal for int() with base 10: '45 135'",
+     "ValueError: invalid literal for int() with base 10: '45 179'",
+     "ValueError: invalid literal for int() with base 10: '45 200'",
+     "ValueError: invalid literal for int() with base 10: '497 287498806'",
+     "ValueError: invalid literal for int() with base 10: '50 20'",
+     "ValueError: invalid literal for int() with base 10: '526 563255553'",
+     "ValueError: invalid literal for int() with base 10: '652 353820061'",
+     "ValueError: invalid literal for int() with base 10: '7 20'",
+     "ValueError: invalid literal for int() with base 10: '999 123456789'"
+    ]
+   },
+   "C": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "7М-2",
+  "name": "Карабаев Алымбек",
+  "set": "7",
+  "tasks": {
+   "A": {
+    "task": "Треугольник",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 1 1'",
+     "ValueError: invalid literal for int() with base 10: '1 1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 2 3'",
+     "ValueError: invalid literal for int() with base 10: '10 1 1'",
+     "ValueError: invalid literal for int() with base 10: '10 6 7'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '2 2 4'",
+     "ValueError: invalid literal for int() with base 10: '3 2 1'",
+     "ValueError: invalid literal for int() with base 10: '3 4 5'",
+     "ValueError: invalid literal for int() with base 10: '4 9 4'",
+     "ValueError: invalid literal for int() with base 10: '5 5 5'",
+     "ValueError: invalid literal for int() with base 10: '5 5 8'",
+     "ValueError: invalid literal for int() with base 10: '5 8 5'",
+     "ValueError: invalid literal for int() with base 10: '7 10 5'",
+     "ValueError: invalid literal for int() with base 10: '8 5 5'"
+    ]
+   },
+   "B": {
+    "task": "Самса",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "SyntaxError: invalid syntax"
+    ]
+   },
+   "C": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "SyntaxError: invalid syntax"
+    ]
+   },
+   "D": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "7М-2",
+  "name": "Нуржанов Жанай",
+  "set": "7",
+  "tasks": {
+   "A": {
+    "task": "Треугольник",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 1 1'",
+     "ValueError: invalid literal for int() with base 10: '1 1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 2 3'",
+     "ValueError: invalid literal for int() with base 10: '10 1 1'",
+     "ValueError: invalid literal for int() with base 10: '10 6 7'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '2 2 4'",
+     "ValueError: invalid literal for int() with base 10: '3 2 1'",
+     "ValueError: invalid literal for int() with base 10: '3 4 5'",
+     "ValueError: invalid literal for int() with base 10: '4 9 4'",
+     "ValueError: invalid literal for int() with base 10: '5 5 5'",
+     "ValueError: invalid literal for int() with base 10: '5 5 8'",
+     "ValueError: invalid literal for int() with base 10: '5 8 5'",
+     "ValueError: invalid literal for int() with base 10: '7 10 5'",
+     "ValueError: invalid literal for int() with base 10: '8 5 5'"
+    ]
+   },
+   "B": {
+    "task": "Самса",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "7М-2",
+  "name": "Таирова Эмилия",
+  "set": "7",
+  "tasks": {
+   "A": {
+    "task": "Треугольник",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 1 1'",
+     "ValueError: invalid literal for int() with base 10: '1 1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 2 3'",
+     "ValueError: invalid literal for int() with base 10: '10 1 1'",
+     "ValueError: invalid literal for int() with base 10: '10 6 7'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '2 2 4'",
+     "ValueError: invalid literal for int() with base 10: '3 2 1'",
+     "ValueError: invalid literal for int() with base 10: '3 4 5'",
+     "ValueError: invalid literal for int() with base 10: '4 9 4'",
+     "ValueError: invalid literal for int() with base 10: '5 5 5'",
+     "ValueError: invalid literal for int() with base 10: '5 5 8'",
+     "ValueError: invalid literal for int() with base 10: '5 8 5'",
+     "ValueError: invalid literal for int() with base 10: '7 10 5'",
+     "ValueError: invalid literal for int() with base 10: '8 5 5'"
+    ]
+   },
+   "B": {
+    "task": "Самса",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 0'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '100 250'",
+     "ValueError: invalid literal for int() with base 10: '1000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1000 999'",
+     "ValueError: invalid literal for int() with base 10: '13 38'",
+     "ValueError: invalid literal for int() with base 10: '17 0'",
+     "ValueError: invalid literal for int() with base 10: '2 7'",
+     "ValueError: invalid literal for int() with base 10: '3 999999999'",
+     "ValueError: invalid literal for int() with base 10: '30 90'",
+     "ValueError: invalid literal for int() with base 10: '365 129135379'",
+     "ValueError: invalid literal for int() with base 10: '40 80'",
+     "ValueError: invalid literal for int() with base 10: '45 135'",
+     "ValueError: invalid literal for int() with base 10: '45 179'",
+     "ValueError: invalid literal for int() with base 10: '45 200'",
+     "ValueError: invalid literal for int() with base 10: '497 287498806'",
+     "ValueError: invalid literal for int() with base 10: '50 20'",
+     "ValueError: invalid literal for int() with base 10: '526 563255553'",
+     "ValueError: invalid literal for int() with base 10: '652 353820061'",
+     "ValueError: invalid literal for int() with base 10: '7 20'",
+     "ValueError: invalid literal for int() with base 10: '999 123456789'"
+    ]
+   },
+   "C": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '0 0'",
+     "ValueError: invalid literal for int() with base 10: '0 1'",
+     "ValueError: invalid literal for int() with base 10: '10 10'",
+     "ValueError: invalid literal for int() with base 10: '12 0'",
+     "ValueError: invalid literal for int() with base 10: '12 34'",
+     "ValueError: invalid literal for int() with base 10: '17 16'",
+     "ValueError: invalid literal for int() with base 10: '17 40'",
+     "ValueError: invalid literal for int() with base 10: '20 15'",
+     "ValueError: invalid literal for int() with base 10: '22 59'",
+     "ValueError: invalid literal for int() with base 10: '23 0'",
+     "ValueError: invalid literal for int() with base 10: '23 50'",
+     "ValueError: invalid literal for int() with base 10: '23 59'",
+     "ValueError: invalid literal for int() with base 10: '5 5'",
+     "ValueError: invalid literal for int() with base 10: '7 30'",
+     "ValueError: invalid literal for int() with base 10: '7 53'",
+     "ValueError: invalid literal for int() with base 10: '8 45'",
+     "ValueError: invalid literal for int() with base 10: '9 5'"
+    ]
+   },
+   "D": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "7М-2",
+  "name": "Токторов Алихан",
+  "set": "7",
+  "tasks": {
+   "A": {
+    "task": "Треугольник",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 1 1'",
+     "ValueError: invalid literal for int() with base 10: '1 1 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '1 2 3'",
+     "ValueError: invalid literal for int() with base 10: '10 1 1'",
+     "ValueError: invalid literal for int() with base 10: '10 6 7'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1'",
+     "ValueError: invalid literal for int() with base 10: '1000000000 1000000000 1000000000'",
+     "ValueError: invalid literal for int() with base 10: '2 2 4'",
+     "ValueError: invalid literal for int() with base 10: '3 2 1'",
+     "ValueError: invalid literal for int() with base 10: '3 4 5'",
+     "ValueError: invalid literal for int() with base 10: '4 9 4'",
+     "ValueError: invalid literal for int() with base 10: '5 5 5'",
+     "ValueError: invalid literal for int() with base 10: '5 5 8'",
+     "ValueError: invalid literal for int() with base 10: '5 8 5'",
+     "ValueError: invalid literal for int() with base 10: '7 10 5'",
+     "ValueError: invalid literal for int() with base 10: '8 5 5'"
+    ]
+   },
+   "B": {
+    "task": "Самса",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "8М",
+  "name": "Абдуллаев Артур",
+  "set": "8",
+  "tasks": {
+   "A": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "8М",
+  "name": "Женишбеков Арлен",
+  "set": "8",
+  "tasks": {
+   "A": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "8М",
+  "name": "Салбарова Нурсезим",
+  "set": "8",
+  "tasks": {
+   "A": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '0 0'",
+     "ValueError: invalid literal for int() with base 10: '0 1'",
+     "ValueError: invalid literal for int() with base 10: '10 10'",
+     "ValueError: invalid literal for int() with base 10: '12 0'",
+     "ValueError: invalid literal for int() with base 10: '12 34'",
+     "ValueError: invalid literal for int() with base 10: '17 16'",
+     "ValueError: invalid literal for int() with base 10: '17 40'",
+     "ValueError: invalid literal for int() with base 10: '20 15'",
+     "ValueError: invalid literal for int() with base 10: '22 59'",
+     "ValueError: invalid literal for int() with base 10: '23 0'",
+     "ValueError: invalid literal for int() with base 10: '23 50'",
+     "ValueError: invalid literal for int() with base 10: '23 59'",
+     "ValueError: invalid literal for int() with base 10: '5 5'",
+     "ValueError: invalid literal for int() with base 10: '7 30'",
+     "ValueError: invalid literal for int() with base 10: '7 53'",
+     "ValueError: invalid literal for int() with base 10: '8 45'",
+     "ValueError: invalid literal for int() with base 10: '9 5'"
+    ]
+   },
+   "B": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "8М",
+  "name": "Темиров Амир",
+  "set": "8",
+  "tasks": {
+   "A": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "WA",
+      "OK",
+      "WA"
+     ],
+     "2": [
+      "OK",
+      "OK",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "TL",
+      "TL",
+      "TL",
+      "TL",
+      "TL",
+      "TL",
+      "TL",
+      "TL"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "SyntaxError: expected ':'"
+    ]
+   },
+   "D": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "8М",
+  "name": "Хазиахметов Имран",
+  "set": "8",
+  "tasks": {
+   "A": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "SyntaxError: invalid syntax"
+    ]
+   },
+   "B": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "8М",
+  "name": "Шеримкулов Арстан",
+  "set": "8",
+  "tasks": {
+   "A": {
+    "task": "Маршрутка",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '0 0'",
+     "ValueError: invalid literal for int() with base 10: '0 1'",
+     "ValueError: invalid literal for int() with base 10: '10 10'",
+     "ValueError: invalid literal for int() with base 10: '12 0'",
+     "ValueError: invalid literal for int() with base 10: '12 34'",
+     "ValueError: invalid literal for int() with base 10: '17 16'",
+     "ValueError: invalid literal for int() with base 10: '17 40'",
+     "ValueError: invalid literal for int() with base 10: '20 15'",
+     "ValueError: invalid literal for int() with base 10: '22 59'",
+     "ValueError: invalid literal for int() with base 10: '23 0'",
+     "ValueError: invalid literal for int() with base 10: '23 50'",
+     "ValueError: invalid literal for int() with base 10: '23 59'",
+     "ValueError: invalid literal for int() with base 10: '5 5'",
+     "ValueError: invalid literal for int() with base 10: '7 30'",
+     "ValueError: invalid literal for int() with base 10: '7 53'",
+     "ValueError: invalid literal for int() with base 10: '8 45'",
+     "ValueError: invalid literal for int() with base 10: '9 5'"
+    ]
+   },
+   "B": {
+    "task": "Лестница из кубиков",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "EOFError: EOF when reading a line"
+    ]
+   },
+   "D": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "9М-1",
+  "name": "Садыбакас Байсан",
+  "set": "9-11",
+  "tasks": {
+   "A": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "TypeError: '<' not supported between instances of 'int' and 'list'"
+    ]
+   },
+   "B": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "SyntaxError: invalid syntax"
+    ]
+   },
+   "C": {
+    "task": "Анаграммы",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Простые числа",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "3": [
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "IndentationError: expected an indented block after 'if' statement on line 7"
+    ]
+   },
+   "E": {
+    "task": "Скобки",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "9М-1",
+  "name": "Сапаров Улукман",
+  "set": "9-11",
+  "tasks": {
+   "A": {
+    "task": "Сдача сомами",
+    "score": 100,
+    "loose": 100,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "2": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "OK",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '-19 41 20 48 -37 33 17'",
+     "ValueError: invalid literal for int() with base 10: '-2 -1 3 3 4 5 6'",
+     "ValueError: invalid literal for int() with base 10: '-49 32 27 17 -23 23 35 -3 10 44 -45 -39 -19 30 20 32 -46 35 -32 37 -45 -10 7 13 -34 -11 -14 5 -33 -22 -25 -2 40 -37 -5 -15 42 24 0 -4 36 -33 -21 37 -48 42 -5 -11 -1 29 -41 -47 -21 -19 -46 37 30 -23 4",
+     "ValueError: invalid literal for int() with base 10: '-50 -49 -48 -47 -46 -45 -44 -43 -42 -41 -40 -39 -38 -37 -36 -35 -34 -33 -32 -31 -30 -29 -28 -27 -26 -25 -24 -23 -22 -21 -20 -19 -18 -17 -16 -15 -14 -13 -12 -11 -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 0 1 2 3",
+     "ValueError: invalid literal for int() with base 10: '0 0 0 0 0 0'",
+     "ValueError: invalid literal for int() with base 10: '1 2 3 4 5'",
+     "ValueError: invalid literal for int() with base 10: '10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 1",
+     "ValueError: invalid literal for int() with base 10: '33 -38 22 30 -28 -13 -35 -17 29 -42 43 -10 -5 -2 -11 -8 -1 14 -41 48 6 -26 27 45 -26 -46 17 -9 -29 -47 20 -44 16 24 -28 -29 -42 -40 -34 -8 22 7 -9 -20 44 38 34 42 -13 8 -3 48 -37 17 -41 -29 -3 14 49",
+     "ValueError: invalid literal for int() with base 10: '4 25 -11 0 17 -2 -34 37 35 31 31 -31 -45 34 7 -38 -34 -13 -17 1 -20 -22 -40 43 2 7 50 -5 -2 -33 -41 -3 24 25 41 29 45 25 -38 49 19 5 -31 31 -30 -15 -41 23 19 -35 50 31 19 41 16 17 4 -43 41 -31 -20 -2",
+     "ValueError: invalid literal for int() with base 10: '41 -14 -33 36 16 6 5 -4 45 18 -37 -28 0 26 -50 5 33 -44 35 -24 -23 40 34 -19 10 23 -30 -1 -7 44 9 39 -38 -40 -1 -31 25 -6 -47 -18 -17 -31 27 -1 20 47 3 42 32 11 16 -6 -25 -5 7 -49 -40 17 27 34 -28 39",
+     "ValueError: invalid literal for int() with base 10: '46 2 11 22 -31 7 -8 46 -14 -42 17 -43 39 23 -26 -18 40 9 -1 37 -32 23 6 -4 -39 3 21 -20 18 -22 32 -20 -27 -10 -40 5 13 13 -36 34 11 37 41 -41 -31 35 -6 -16 39 -43 -17 -39 12 -12 9 -46 47 2 -34 -43 2",
+     "ValueError: invalid literal for int() with base 10: '5 4 3 2'"
+    ]
+   },
+   "C": {
+    "task": "Анаграммы",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Простые числа",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "TL",
+      "WA",
+      "WA",
+      "TL",
+      "TL"
+     ],
+     "3": [
+      "TL",
+      "TL",
+      "TL",
+      "TL"
+     ]
+    },
+    "errors": []
+   },
+   "E": {
+    "task": "Скобки",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 100,
+  "total_loose": 100
+ },
+ {
+  "class": "9М-1",
+  "name": "Темирбаев Байсар",
+  "set": "9-11",
+  "tasks": {
+   "A": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "SyntaxError: invalid syntax"
+    ]
+   },
+   "B": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Анаграммы",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Простые числа",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "3": [
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 1'",
+     "ValueError: invalid literal for int() with base 10: '1 10'",
+     "ValueError: invalid literal for int() with base 10: '1 1000'",
+     "ValueError: invalid literal for int() with base 10: '1 100000'",
+     "ValueError: invalid literal for int() with base 10: '1 1999993'",
+     "ValueError: invalid literal for int() with base 10: '1 2000000'",
+     "ValueError: invalid literal for int() with base 10: '1 99991'",
+     "ValueError: invalid literal for int() with base 10: '10 20'",
+     "ValueError: invalid literal for int() with base 10: '1000000 2000000'",
+     "ValueError: invalid literal for int() with base 10: '12345 67890'",
+     "ValueError: invalid literal for int() with base 10: '1999000 2000000'",
+     "ValueError: invalid literal for int() with base 10: '2 2'",
+     "ValueError: invalid literal for int() with base 10: '4 4'",
+     "ValueError: invalid literal for int() with base 10: '500 600'",
+     "ValueError: invalid literal for int() with base 10: '50000 50000'",
+     "ValueError: invalid literal for int() with base 10: '97 97'",
+     "ValueError: invalid literal for int() with base 10: '990 1000'",
+     "ValueError: invalid literal for int() with base 10: '99000 100000'"
+    ]
+   },
+   "E": {
+    "task": "Скобки",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "9М-2",
+  "name": "Абдуразакова Аяна",
+  "set": "9-11",
+  "tasks": {
+   "A": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Анаграммы",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Простые числа",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "3": [
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "SyntaxError: invalid syntax"
+    ]
+   },
+   "E": {
+    "task": "Скобки",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "3": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "IndentationError: expected an indented block after 'for' statement on line 4"
+    ]
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "9М-2",
+  "name": "Арстанбекова Акмарал",
+  "set": "9-11",
+  "tasks": {
+   "A": {
+    "task": "Сдача сомами",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "WA",
+      "OK",
+      "OK",
+      "WA",
+      "OK",
+      "OK",
+      "WA"
+     ],
+     "2": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "WA",
+      "OK",
+      "OK",
+      "WA",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Потепление",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "RE",
+      "OK",
+      "OK",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": [
+     "NameError: name 'b' is not defined"
+    ]
+   },
+   "C": {
+    "task": "Анаграммы",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Простые числа",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "OK",
+      "WA",
+      "OK",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "OK",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "E": {
+    "task": "Скобки",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 0,
+  "total_loose": 0
+ },
+ {
+  "class": "9М-2",
+  "name": "Джайлоева Жибек",
+  "set": "9-11",
+  "tasks": {
+   "A": {
+    "task": "Сдача сомами",
+    "score": 100,
+    "loose": 100,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "2": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Потепление",
+    "score": 100,
+    "loose": 100,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "2": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Анаграммы",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Простые числа",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "RE",
+      "RE"
+     ],
+     "1": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "2": [
+      "RE",
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ],
+     "3": [
+      "RE",
+      "RE",
+      "RE",
+      "RE"
+     ]
+    },
+    "errors": [
+     "ValueError: invalid literal for int() with base 10: '1 1'",
+     "ValueError: invalid literal for int() with base 10: '1 10'",
+     "ValueError: invalid literal for int() with base 10: '1 1000'",
+     "ValueError: invalid literal for int() with base 10: '1 100000'",
+     "ValueError: invalid literal for int() with base 10: '1 1999993'",
+     "ValueError: invalid literal for int() with base 10: '1 2000000'",
+     "ValueError: invalid literal for int() with base 10: '1 99991'",
+     "ValueError: invalid literal for int() with base 10: '10 20'",
+     "ValueError: invalid literal for int() with base 10: '1000000 2000000'",
+     "ValueError: invalid literal for int() with base 10: '12345 67890'",
+     "ValueError: invalid literal for int() with base 10: '1999000 2000000'",
+     "ValueError: invalid literal for int() with base 10: '2 2'",
+     "ValueError: invalid literal for int() with base 10: '4 4'",
+     "ValueError: invalid literal for int() with base 10: '500 600'",
+     "ValueError: invalid literal for int() with base 10: '50000 50000'",
+     "ValueError: invalid literal for int() with base 10: '97 97'",
+     "ValueError: invalid literal for int() with base 10: '990 1000'",
+     "ValueError: invalid literal for int() with base 10: '99000 100000'"
+    ]
+   },
+   "E": {
+    "task": "Скобки",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 200,
+  "total_loose": 200
+ },
+ {
+  "class": "9М-2",
+  "name": "Шамиев Амир",
+  "set": "9-11",
+  "tasks": {
+   "A": {
+    "task": "Сдача сомами",
+    "score": 100,
+    "loose": 100,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "2": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": []
+   },
+   "B": {
+    "task": "Потепление",
+    "score": 100,
+    "loose": 100,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "2": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": []
+   },
+   "C": {
+    "task": "Анаграммы",
+    "score": 100,
+    "loose": 100,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "2": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "3": [
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": []
+   },
+   "D": {
+    "task": "Простые числа",
+    "score": 100,
+    "loose": 100,
+    "groups": {
+     "0": [
+      "OK",
+      "OK"
+     ],
+     "1": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "2": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ],
+     "3": [
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    "errors": []
+   },
+   "E": {
+    "task": "Скобки",
+    "score": 0,
+    "loose": 0,
+    "groups": {
+     "0": [
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "1": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "2": [
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ],
+     "3": [
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA",
+      "WA"
+     ]
+    },
+    "errors": []
+   }
+  },
+  "total": 400,
+  "total_loose": 400
+ }
+]
